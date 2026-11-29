@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="es">
-<link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
 <head>
     <meta charset="UTF-8">
     <title>
         @yield('title')
     </title>
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
 </head>
 <body>
     <header>
-        @yield('header')
         @include('_partials.nav')
+        @yield('header')
     </header>
 
     <main>
@@ -18,7 +18,7 @@
     </main>
 
     <footer>
-        <p>Año: &copy; 2025</p>
+        <p>&copy; {{ date('Y') }} Viajes Bálticos. Todos los deseos reservados. Nojus Sutkaitis</p>
     </footer>
 </body>
 </html>
