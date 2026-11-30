@@ -12,12 +12,12 @@
             La ciudad del Frio, con la capital de Vilnius.
         </x-card>
 
-        <x-card title="Letonia" image="letonia.jpg" precio="429" dias="4"
+        <x-card title="Riga" image="letonia.jpg" precio="429" dias="4"
                 url="https://es.wikipedia.org/wiki/Riga">
             Riga y su casco antiguo medieval, con la Casa de los Cabezas Negras.
         </x-card>
 
-        <x-card title="Estonia" image="estonia.jpg" precio="349" dias="3"
+        <x-card title="Tallin" image="estonia.jpg" precio="349" dias="3"
                 url="https://es.wikipedia.org/wiki/Tallin">
             Tallin, una ciudad de cuento con murallas, torres y calles empedradas.
         </x-card>
