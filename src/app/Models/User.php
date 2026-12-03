@@ -6,6 +6,7 @@ namespace App\Models;
 
 use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
@@ -47,6 +48,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
-    
-    
+
+    public function recursos(): HasMany
+    {
+        return $this->hasMany(Recurso::class);
+    }
 }

@@ -12,7 +12,4 @@ class Recurso extends Model
     public function user(){     
         return $this->belongsTo(User::class);
     }
-    public function recursos(){
-        return $this->hasMany(Recurso::class);
-    }
 }
