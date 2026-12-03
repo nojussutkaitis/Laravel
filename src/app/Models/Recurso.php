@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Recurso extends Model
+{
+    protected $fillable = ['user_id', 'titulo', 'descripcion'];
+
+    
+    public function user(){     
+        return $this->belongsTo(User::class);
+    }
+    public function recursos(){
+        return $this->hasMany(Recurso::class);
+    }
+}
