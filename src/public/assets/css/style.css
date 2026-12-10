@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: #fff;
 }
 
 h1 {
@@ -84,3 +84,24 @@ footer { text-align: center; padding: 20px; }
 
 .portada h1 { color: #fff; font-size: 56px; margin: 0 0 10px; }
 .portada p  { color: #fff; font-size: 24px; margin: 0 0 24px; }
+
+
+table { border-collapse: collapse;
+    width: 100%;
+    max-width: 800px;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+th {
+    background: #000000;
+    color: #fff;
+}
+
+tr:nth-child(even) td {
+    background: #fafafa;
+}

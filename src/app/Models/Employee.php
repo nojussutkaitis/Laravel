@@ -19,4 +19,10 @@ class Employee extends Model
         'emp_hire_date',
         'salary',
     ];
+
+    protected $casts = [
+        'emp_birth_date' => 'date',
+        'emp_hire_date'  => 'date',
+        'salary'         => 'float',
+    ];
 }

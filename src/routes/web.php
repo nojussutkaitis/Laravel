@@ -6,6 +6,7 @@ use App\Models\Note;
 use App\Models\Employee;
 use App\Models\User;
 use App\Http\Controllers\RecursoController;
+use App\Http\Controllers\EmployeeController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -48,7 +49,7 @@ Route::get('/eliminar-nota', function () {
 
 Route::get('/crear-empleado', function () {
     Employee::create([
-        'emp_id'         => 1,
+        'emp_id'         => 101,
         'emp_firstname'  => 'Nojus',
         'emp_lastname'   => 'Sutkaitis',
         'emp_birth_date' => '2006-01-10',
@@ -76,3 +77,10 @@ Route::get('/recursos/create/{id}', [RecursoController::class, 'createForUser'
 
 Route::get('/usersWithResources', [UserController::class, 'usersWithResources'
         ])->name('users.withResources');
+
+
+
+Route::get('/employees/by-id', [EmployeeController::class, 'byId'])->name('employees.byId');
+Route::get('/employees/by-lastname', [EmployeeController::class, 'byLastName'])->name('employees.byLastName');
+Route::get('/employees/filter-letter', [EmployeeController::class, 'lastNameStartsWith'])->name('employees.starts');
+Route::get('/employees/filter-year', [EmployeeController::class, 'bornIn'])->name('employees.born');

@@ -1,4 +1,4 @@
-<h1>Listado de Recursos</h1>
+<h1>Listado de Recursos de Nojus Sutkaitis</h1>
 
 <ul>
 @foreach ($recursos as $recurso)

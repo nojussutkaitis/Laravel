@@ -1,4 +1,4 @@
-<h1>Usuarios con recursos</h1>
+<h1>Usuarios con recursos Nojus Sutkaitis</h1>
 
 <ul>
 @foreach ($usuarios as $usuario)

@@ -7,10 +7,10 @@
     <title>Usuarios</title>
 </head>
 <body>
-    <h1>Listado de Usuarios</h1>
+    <h1>Listado de Usuarios de Nojus Sutkaitis</h1>
 
 @if ($usuarios->isEmpty())
-    <p>No hay usuarios disponibles.</p>
+    <p>No hay usuarios disponibles Nojus Sutkaitis</p>
 @else
     <ul>
         @foreach ($usuarios as $usuario)
