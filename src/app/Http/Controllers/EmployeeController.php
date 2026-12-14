@@ -52,7 +52,7 @@ class EmployeeController extends Controller
 
         return view('employees.index', [
             'employees' => $employees,
-            'title'     => 'Empleados nacidos en ' . self::BIRTH_YEAR . 'Nojus Sutkaitis',
+            'title'     => 'Empleados nacidos en ' . self::BIRTH_YEAR . ' Nojus Sutkaitis',
         ]);
     }
 }

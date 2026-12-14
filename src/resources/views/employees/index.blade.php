@@ -6,6 +6,7 @@
 </head>
 <body>
     <h1>{{ $title }}</h1>
+    <p>Total de registros: {{ $employees->count() }}</p>
     @if ($employees->isEmpty())
         <p>NO HAY EMPLEADOS NOJUS SUTKAITIS</p>
     @else

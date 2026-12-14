@@ -62,7 +62,7 @@ Route::get('/crear-empleado', function () {
 
 
 
-Route::get('/', [UserController::class, 'index'])->name('user.index');
+Route::get('/users', [UserController::class, 'index'])->name('user.index');
 
 Route::get('/create', [UserController::class, 'create'])->name('user.create');
 
