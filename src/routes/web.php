@@ -7,6 +7,9 @@ use App\Models\Employee;
 use App\Models\User;
 use App\Http\Controllers\RecursoController;
 use App\Http\Controllers\EmployeeController;
+use App\Http\Controllers\NoteController;
+use App\Http\Controllers\ProductController;
+
 
 Route::get('/', function () {
     return view('welcome');
@@ -84,3 +87,36 @@ Route::get('/employees/by-id', [EmployeeController::class, 'byId'])->name('emplo
 Route::get('/employees/by-lastname', [EmployeeController::class, 'byLastName'])->name('employees.byLastName');
 Route::get('/employees/filter-letter', [EmployeeController::class, 'lastNameStartsWith'])->name('employees.starts');
 Route::get('/employees/filter-year', [EmployeeController::class, 'bornIn'])->name('employees.born');
+
+
+
+Route::get('/nota/{id}', function ($id) {
+    return "Mostrando la nota con ID: $id";
+});
+
+Route::get('/usuario/{id}/nota/{nota_id}', function ($id, $nota_id) {
+    
+return "Usuario $id - Nota $nota_id";
+});
+
+//Route::get('/note/{id}', [NoteController::class, 'show'])->name('note.show');
+
+
+
+Route::get('/note', [NoteController::class, 'index'])->name('note.index');
+
+
+Route::get('/note/create', [NoteController::class, 'create'])->name('note.create');
+
+Route::post('/note/store', [NoteController::class, 'store'])->name('note.store');
+
+Route::get('/note/edit/{note}', [NoteController::class, 'edit'])->name('note.edit');
+
+Route::put('/note/update/{note}', [NoteController::class, 'update'])->name('note.update');
+
+Route::get('/note/show/{note}', [NoteController::class, 'show'])->name('note.show');
+
+
+Route::delete('/note/destroy/{note}', [NoteController::class, 'destroy'])->name('note.destroy');
+
+Route::resource('product', ProductController::class);
